@@ -9,6 +9,7 @@ from openpyxl.styles import Font, PatternFill
 from openpyxl.utils import get_column_letter
 
 from .source import SITE
+from .units import add_unit_sheets
 
 
 def export(name, records, output):
@@ -51,6 +52,7 @@ def export(name, records, output):
             for cell in cells:
                 if cell.data_type == "f":
                     cell.data_type = "s"
+    add_unit_sheets(book, people)
     output = Path(output)
     output.parent.mkdir(parents=True, exist_ok=True)
     with NamedTemporaryFile(dir=output.parent, suffix=".xlsx", delete=False) as tmp:

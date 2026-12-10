@@ -26,3 +26,5 @@ Boş alanlar YÖK listesindeki eksik bilgileri gösterir. Araştırma konuları 
 `inventory/source.py` kurum eşleştirmesini, sayfalamayı ve kayıt kontrollerini yürütür. `inventory/excel.py` çalışma kitabını üretir. Kaynak toplamı değişirse veya bir profil yinelenirse işlem durur. Başarılı çalıştırma seçili çıktı dosyasını yeniler.
 
 [Kaynak: YÖK Akademik](https://akademik.yok.gov.tr/universities)
+
+Her fakülte, yüksekokul ve rektörlük için ayrıca bir sekme oluşturulur. Gruplama kadro yolunda üniversiteden sonra gelen ilk birime dayanır.
