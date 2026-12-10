@@ -35,6 +35,8 @@ Boş hücreler YÖK listesindeki eksik bilgileri gösterir. Çalışma alanları
 
 Veri kaynağı [YÖK Akademik üniversite listesi](https://akademik.yok.gov.tr/universities).
 
+Bağlantı hatası alırsanız YÖK Akademik adresinin komutu çalıştırdığınız ortamdan erişilebilir olduğunu kontrol edin. Bağlantı kurulamazsa komut hata nedenini gösterir ve mevcut Excel dosyasını korur.
+
 #### Lisans
 
 Projenin kaynak kodu ve belgeleri [MIT Lisansı](LICENSE) kapsamındadır. YÖK Akademik'ten alınan veriler ve bu verileri içeren Excel çıktıları lisansın kapsamı dışındadır.
@@ -72,6 +74,8 @@ Piri Reis University is the example in `config.toml`. To select another universi
 Blank cells indicate missing information in the YÖK list. Research areas come from profile records. An academic can count toward multiple keywords. The run stops if the total reported by the source changes or a profile appears twice.
 
 The data source is the [YÖK Academic university list](https://akademik.yok.gov.tr/universities).
+
+If you see a connection error, check whether you can reach YÖK Academic from the environment where you run the command. If the connection fails, the command reports the reason and preserves any existing workbook.
 
 #### License
 

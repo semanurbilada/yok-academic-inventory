@@ -1,8 +1,10 @@
 import argparse
 import tomllib
 from pathlib import Path
-from .source import collect
+from urllib.error import URLError
+
 from .excel import export
+from .source import SITE, collect
 
 
 def main():
@@ -10,7 +12,10 @@ def main():
     parser.add_argument("--config", type=Path, default=Path("config.toml"))
     args = parser.parse_args()
     config = tomllib.loads(args.config.read_text(encoding="utf-8"))
-    name, records = collect(config["university"])
+    try:
+        name, records = collect(config["university"])
+    except (URLError, TimeoutError, ConnectionError) as error:
+        parser.exit(1, f"YÖK Akademik isteği başarısız ({SITE}). {error}\n")
     path = args.config.parent / config["output"]
     export(name, records, path)
     print(f"{name} · {len(records)} akademisyen · {path}")
