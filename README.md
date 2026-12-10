@@ -20,7 +20,9 @@ python -m inventory --config config.toml
 
 Windows PowerShell'de sanal ortamı etkinleştirmek için `source .venv/bin/activate` yerine `.\.venv\Scripts\Activate.ps1` kullanın.
 
-`config.toml` dosyasındaki Piri Reis Üniversitesi adı örnektir. Başka bir üniversite seçmek için `university` değerini YÖK Akademik listesindeki Türkçe veya İngilizce tam adla değiştirin. `output` yolu, yapılandırma dosyasının bulunduğu dizine göredir. Depodaki ayarla çıktı `output/envanter.xlsx` dosyasına yazılır. Başarılı her çalıştırma seçili çıktı dosyasını yeniler.
+`config.toml` dosyasındaki Piri Reis Üniversitesi adı örnektir. Başka bir üniversite seçmek için `university` değerini YÖK Akademik listesindeki Türkçe veya İngilizce tam adla değiştirin.
+
+Varsayılan çıktı `output/<Üniversite adı> Akademik Envanter.xlsx` biçiminde adlandırılır. Özel bir dosya yolu kullanmak için yapılandırmaya `output = "output/rapor.xlsx"` gibi bir değer ekleyin. Göreli yollar yapılandırma dosyasının bulunduğu dizinden hesaplanır. Başarılı her çalıştırma seçili çıktı dosyasını yeniler.
 
 #### Excel çıktısı
 
@@ -60,7 +62,9 @@ python -m inventory --config config.toml
 
 On Windows PowerShell, use `.\.venv\Scripts\Activate.ps1` to activate the virtual environment in place of `source .venv/bin/activate`.
 
-Piri Reis University is the example in `config.toml`. To select another university, set `university` to its full Turkish or English name as listed in YÖK Academic. The `output` path is relative to the directory containing the configuration file. The configuration included in this repository writes to `output/envanter.xlsx`. Each successful run replaces the selected output file.
+Piri Reis University is the example in `config.toml`. To select another university, set `university` to its full Turkish or English name as listed in YÖK Academic.
+
+The default workbook path is `output/<University name> Akademik Envanter.xlsx`. To choose a custom path, set `output` in the configuration, for example `output = "output/report.xlsx"`. Relative paths are resolved from the directory containing the configuration file. Each successful run replaces the selected output file.
 
 #### Excel output
 
