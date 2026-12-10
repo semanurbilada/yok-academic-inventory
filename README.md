@@ -20,7 +20,7 @@ python -m inventory --config config.toml
 
 Windows PowerShell'de sanal ortamı etkinleştirmek için `source .venv/bin/activate` yerine `.\.venv\Scripts\Activate.ps1` kullanın.
 
-`config.toml` dosyasındaki `university` değerini YÖK Akademik listesindeki Türkçe veya İngilizce tam üniversite adıyla değiştirin. `output` yolu, yapılandırma dosyasının bulunduğu dizine göredir. Depodaki ayarla çıktı `output/envanter.xlsx` dosyasına yazılır. Başarılı her çalıştırma seçili çıktı dosyasını yeniler.
+`config.toml` dosyasındaki Piri Reis Üniversitesi adı örnektir. Başka bir üniversite seçmek için `university` değerini YÖK Akademik listesindeki Türkçe veya İngilizce tam adla değiştirin. `output` yolu, yapılandırma dosyasının bulunduğu dizine göredir. Depodaki ayarla çıktı `output/envanter.xlsx` dosyasına yazılır. Başarılı her çalıştırma seçili çıktı dosyasını yeniler.
 
 #### Excel çıktısı
 
@@ -34,6 +34,10 @@ Windows PowerShell'de sanal ortamı etkinleştirmek için `source .venv/bin/acti
 Boş hücreler YÖK listesindeki eksik bilgileri gösterir. Çalışma alanları profil kayıtlarından alınır. Bir akademisyen birden fazla anahtar kelimede sayılabilir. Kaynak toplamı değişirse veya bir profil yinelenirse işlem durur.
 
 Veri kaynağı [YÖK Akademik üniversite listesi](https://akademik.yok.gov.tr/universities).
+
+#### Lisans
+
+Projenin kaynak kodu ve belgeleri [MIT Lisansı](LICENSE) kapsamındadır. YÖK Akademik'ten alınan veriler ve bu verileri içeren Excel çıktıları lisansın kapsamı dışındadır.
 
 ## English
 
@@ -54,7 +58,7 @@ python -m inventory --config config.toml
 
 On Windows PowerShell, use `.\.venv\Scripts\Activate.ps1` to activate the virtual environment in place of `source .venv/bin/activate`.
 
-Set `university` in `config.toml` to the university's full Turkish or English name as listed in YÖK Academic. The `output` path is relative to the directory containing the configuration file. The configuration included in this repository writes to `output/envanter.xlsx`. Each successful run replaces the selected output file.
+Piri Reis University is the example in `config.toml`. To select another university, set `university` to its full Turkish or English name as listed in YÖK Academic. The `output` path is relative to the directory containing the configuration file. The configuration included in this repository writes to `output/envanter.xlsx`. Each successful run replaces the selected output file.
 
 #### Excel output
 
@@ -67,4 +71,8 @@ Set `university` in `config.toml` to the university's full Turkish or English na
 
 Blank cells indicate missing information in the YÖK list. Research areas come from profile records. An academic can count toward multiple keywords. The run stops if the total reported by the source changes or a profile appears twice.
 
-Data source is the [YÖK Academic university list](https://akademik.yok.gov.tr/universities).
+The data source is the [YÖK Academic university list](https://akademik.yok.gov.tr/universities).
+
+#### License
+
+The project's source code and documentation are available under the [MIT License](LICENSE). Data retrieved from YÖK Academic and Excel files containing that data fall outside the license's scope.
